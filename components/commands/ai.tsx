@@ -14,12 +14,8 @@ const sections = [
     text: "Through MCP, agents work directly with Vercel, Railway, AWS and Stripe, from the first commit to checking what is deployed.",
   },
   {
-    title: "AI inside the product",
-    text: "Landing Factory uses Claude to design, check and publish a website a day. Type 'projects landingfactory'.",
-  },
-  {
-    title: "Generated art",
-    text: "Higgsfield for game sprites. Type 'projects dontgetlost'.",
+    title: "At work",
+    text: "At Resser, AI helps me speed up development and automate code testing, code review and Azure DevOps administration. Type 'experience' for more about the job.",
   },
 ];
 
