@@ -36,6 +36,27 @@ export const projects: Project[] = [
     stack: ["Next.js", "Convex", "Convex Auth", "Tailwind", "shadcn/ui"],
   },
   {
+    slug: "dataplatform",
+    name: "Real-time data platform",
+    status: "in development",
+    tagline:
+      "Multi-tenant platform that ingests, stores and streams live data.",
+    details: [
+      "Go services take in events and only confirm them once they are safely stored, so failed ones are retried and history can be replayed.",
+      "Live updates reach a React dashboard over WebSockets, with roles and permissions for each organization.",
+      "All of the infrastructure is defined in code.",
+    ],
+    stack: [
+      "Go",
+      "AWS CDK",
+      "Kinesis",
+      "PostgreSQL",
+      "Valkey",
+      "Cognito",
+      "React",
+    ],
+  },
+  {
     slug: "xrooms",
     name: "Xrooms",
     status: "live",

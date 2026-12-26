@@ -7,7 +7,7 @@ const sections = [
   },
   {
     title: "In numbers",
-    text: "Over 140 pull requests built with Claude and merged across 8 of my repositories in 2026.",
+    text: "Over 170 pull requests built with Claude and merged across 9 of my repositories in 2026.",
   },
   {
     title: "Connected tools",
