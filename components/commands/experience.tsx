@@ -8,6 +8,7 @@ const jobs = [
       "Delivered full-stack features for the company's main GPS tracking system, with real-time data on ASP.NET Core, C# and SQL Server.",
       "Developed and published iOS and Android apps with React Native, from prototype to live deployment.",
       "Created the internal React component library from scratch.",
+      "Integrating AI workflows into my day-to-day work, similar to the ones I use in my own projects.",
     ],
   },
   {

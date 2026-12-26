@@ -11,19 +11,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    slug: "cuenton",
-    name: "Cuentón",
-    status: "demo",
-    tagline: "Scan, split and pay the restaurant bill from your phone.",
-    details: [
-      "Diners scan the QR on their table, split the bill by dish, evenly or by amount, and pay. Everyone at the table sees it update live.",
-      "Restaurants get a staff panel, a menu editor and payouts to their own Stripe account.",
-      "Open to try with test cards.",
-    ],
-    stack: ["Next.js", "Convex", "Stripe Connect", "Resend", "Vercel"],
-    url: "https://cuenton.app",
-  },
-  {
     slug: "inmobi",
     name: "Inmobi",
     status: "in production",
@@ -55,6 +42,19 @@ export const projects: Project[] = [
       "Cognito",
       "React",
     ],
+  },
+  {
+    slug: "cuenton",
+    name: "Cuentón",
+    status: "demo",
+    tagline: "Scan, split and pay the restaurant bill from your phone.",
+    details: [
+      "Diners scan the QR on their table, split the bill by dish, evenly or by amount, and pay. Everyone at the table sees it update live.",
+      "Restaurants get a staff panel, a menu editor and payouts to their own Stripe account.",
+      "Open to try with test cards.",
+    ],
+    stack: ["Next.js", "Convex", "Stripe Connect", "Resend", "Vercel"],
+    url: "https://cuenton.app",
   },
   {
     slug: "xrooms",
@@ -113,17 +113,6 @@ export const projects: Project[] = [
       "PostgreSQL",
       "Railway",
     ],
-  },
-  {
-    slug: "landingfactory",
-    name: "Landing Factory",
-    status: "in development",
-    tagline: "An AI agent that designs and publishes a website a day.",
-    details: [
-      "Claude studies a local business's photos, designs a one-page site for it, looks at screenshots of its own work and fixes what is wrong.",
-      "Automated checks on desktop and phone hold back any page with faults. Pages come down after 7 days.",
-    ],
-    stack: ["Claude", "Node.js", "Playwright", "Google Places", "Vercel"],
   },
   {
     slug: "lotero",
