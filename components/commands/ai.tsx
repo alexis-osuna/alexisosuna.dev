@@ -17,10 +17,6 @@ const sections = [
     title: "At work",
     text: "I'm integrating similar AI workflows into what I do at Resser. Type 'experience' for more about the job.",
   },
-  {
-    title: "Generated art",
-    text: "Higgsfield for game sprites. Type 'projects dontgetlost'.",
-  },
 ];
 
 export const ai = (): JSX.Element => {

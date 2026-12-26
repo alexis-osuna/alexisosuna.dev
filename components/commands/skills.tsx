@@ -38,12 +38,7 @@ interface Skill {
 const groups: { title: string; skills: Skill[] }[] = [
   {
     title: "AI",
-    skills: [
-      { name: "Claude Code" },
-      { name: "Claude API" },
-      { name: "MCP" },
-      { name: "Higgsfield" },
-    ],
+    skills: [{ name: "Claude Code" }, { name: "Claude API" }, { name: "MCP" }],
   },
   {
     title: "Languages",

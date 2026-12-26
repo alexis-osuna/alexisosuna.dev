@@ -1,11 +1,12 @@
 const jobs = [
   {
-    role: "Middle Web Developer",
+    role: "Middle Web Developer, now Tech Lead",
     company: "Resser",
     dates: "Sep 2022 - Present",
     points: [
+      "Tech lead of the company's main GPS tracking platform, after delivering full-stack features for it with ASP.NET Core, C# and SQL Server.",
+      "Worked on the main message processing that takes data from GPS trackers to the company's servers.",
       "Led development of a large-scale CRM/ERP platform with React and TypeScript.",
-      "Delivered full-stack features for the company's main GPS tracking system, with real-time data on ASP.NET Core, C# and SQL Server.",
       "Developed and published iOS and Android apps with React Native, from prototype to live deployment.",
       "Created the internal React component library from scratch.",
       "Integrating AI workflows into my day-to-day work, similar to the ones I use in my own projects.",

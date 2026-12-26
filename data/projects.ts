@@ -103,7 +103,6 @@ export const projects: Project[] = [
     details: [
       "PS1-style 3D in the browser. The mist closes in and only the last survivor keeps their loot.",
       "The match server decides everything, and shares its rules code with the client.",
-      "First-person weapon sprites generated with Higgsfield.",
     ],
     stack: [
       "TypeScript",
