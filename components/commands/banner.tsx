@@ -30,6 +30,8 @@ export const banner = (): JSX.Element => {
       <div>
         <p>{"Type 'help' to see the list of available commands."}</p>
         <p>{"Type 'about' to know more about me."}</p>
+        <p>{"Type 'projects' to see what I've been building."}</p>
+        <p>{"Type 'ai' to see how I work with AI."}</p>
         <p>
           {"Type 'repo' or click "}
           <a
