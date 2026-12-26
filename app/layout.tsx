@@ -6,7 +6,8 @@ const font = Source_Code_Pro({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Alexis Osuna",
-  description: "Web development is my passion.",
+  description:
+    "Full stack developer in Guadalajara, Mexico. Web apps, mobile apps and browser games, built with AI agents.",
 };
 
 export default function RootLayout({

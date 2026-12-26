@@ -1,5 +1,6 @@
 import {
   SiNextdotjs,
+  SiReact,
   SiTailwindcss,
   SiTypescript,
   SiVercel,
@@ -59,6 +60,11 @@ export const summary = (): JSX.Element => {
               color: "#3178C6",
             },
             {
+              name: "React",
+              icon: SiReact,
+              color: "#61DAFB",
+            },
+            {
               name: "Next.js",
               icon: SiNextdotjs,
             },
@@ -80,6 +86,12 @@ export const summary = (): JSX.Element => {
               <p>{value.name}</p>
             </div>
           ))}
+          <p>
+            <span className="font-bold text-amber-500 dark:text-blue-500">
+              AI:{" "}
+            </span>{" "}
+            Claude Code, Claude API, MCP
+          </p>
           <p>
             <span className="font-bold text-amber-500 dark:text-blue-500">
               Repo:{" "}
