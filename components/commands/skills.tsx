@@ -93,6 +93,7 @@ const groups: { title: string; skills: Skill[] }[] = [
       { name: "AWS CDK" },
       { name: "Kinesis" },
       { name: "Azure", icon: SiMicrosoftazure, color: "#0078D4" },
+      { name: "Azure DevOps" },
       { name: "Docker", icon: SiDocker, color: "#2496ED" },
     ],
   },

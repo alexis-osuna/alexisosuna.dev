@@ -15,7 +15,7 @@ const sections = [
   },
   {
     title: "At work",
-    text: "I'm integrating similar AI workflows into what I do at Resser. Type 'experience' for more about the job.",
+    text: "At Resser, AI helps me speed up development and automate code testing, code review and Azure DevOps administration. Type 'experience' for more about the job.",
   },
 ];
 

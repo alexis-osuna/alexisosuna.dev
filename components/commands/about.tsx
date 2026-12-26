@@ -12,7 +12,7 @@ export const about = (): JSX.Element => {
       </p>
       <p>
         {
-          "I'm a full stack developer from Guadalajara, Mexico. I build web apps, mobile apps and browser games, mostly with TypeScript, React and Next.js, and I use AI agents every day to ship them faster."
+          "I'm a tech lead and full stack developer from Guadalajara, Mexico. I build web apps, mobile apps and browser games, mostly with TypeScript, React and Next.js, and I use AI agents every day to ship them faster."
         }
       </p>
       <p className="mb-4">
